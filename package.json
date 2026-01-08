@@ -1,7 +1,9 @@
 {
 	"dependencies": {
-		"ai": "^6.0.21",
+		"@ai-sdk/google": "^3.0.6",
 		"@ai-sdk/react": "^3.0.21",
+		"ai": "^6.0.21",
 		"zod": "^4.3.5"
-	}
+	},
+	"type":"module"
 }
